@@ -1,0 +1,109 @@
+{
+  "scan_pair": "08_001735_001742",
+  "run_id": 42,
+  "source_sha256": "5401dec2c5790badac06ca3bfe416ddebb1949dbfa9256e3894c9fab1a3ce0df",
+  "target_sha256": "3e934953de7e98af1d5842d81e940b9016143139335ccb413525e62c66692cea",
+  "format": "KITTI odometry Velodyne scans. Each row is four little-endian float32 values (x, y, z, reflectance). Use the first three in metres.",
+  "columns": [
+    "KISS-ICP",
+    "KISS-Matcher",
+    "MFOGCID"
+  ],
+  "reference": "All transforms act on source columns. Normalize both clouds using (xyz - centroid_m) / scale_m.",
+  "view": {
+    "azimuth_deg": -9,
+    "elevation_deg": 90,
+    "camera_matrix": [
+      [
+        0.9876883405951378,
+        0.15643446504023087,
+        -9.578848344392363e-18
+      ],
+      [
+        -0.15643446504023087,
+        0.9876883405951378,
+        -6.047846824324981e-17
+      ],
+      [
+        0.0,
+        6.123233995736766e-17,
+        1.0
+      ]
+    ],
+    "projection": "Right-multiply row coordinates in metres by camera_matrix. Keep points with world z > min_z_m before projection. Clip each panel strictly inside its window. Sort by increasing projected z, stable, target before source.",
+    "min_z_m": -100,
+    "overview_center_m": [
+      -5,
+      5.15
+    ],
+    "overview_width_m": 51.150000000000006,
+    "overview_height_m": 20.548784454414417,
+    "detail_center_m": [
+      -6.015,
+      12.715
+    ],
+    "detail_width_m": 2.58,
+    "detail_height_m": 1.72
+  },
+  "error_map": {
+    "points": 71268,
+    "point_key": "One-based source scan row index in plot order. Plot at positions transformed by truth_m. Each value is the point displacement between estimate_m and truth_m divided by scale_m.",
+    "log10_range": [
+      -4,
+      -1.75
+    ],
+    "palette": "For i = 1 to 256 use RGB = clip(1.5 - abs(4*i/256 - [3, 2, 1]), 0, 1).",
+    "marker_area_pt2": 0.10837499999999999
+  },
+  "overlay": {
+    "counts": {
+      "KISS-ICP": {
+        "full_source": 72255,
+        "full_target": 81342,
+        "detail_source": 953,
+        "detail_target": 1584
+      },
+      "KISS-Matcher": {
+        "full_source": 73462,
+        "full_target": 81342,
+        "detail_source": 1049,
+        "detail_target": 1584
+      },
+      "MFOGCID": {
+        "full_source": 71296,
+        "full_target": 81342,
+        "detail_source": 981,
+        "detail_target": 1584
+      }
+    },
+    "source": "#f3b130",
+    "target": "#018dcb",
+    "overview_marker_area_pt2": 0.05346499999999999,
+    "detail_marker_area_pt2": 1.45,
+    "overview_alpha_source_target": [
+      0.68,
+      0.62
+    ],
+    "detail_alpha_source_target": [
+      0.89,
+      0.78
+    ],
+    "ellipse_units": "Center x, y relative to lower left and full width, height as fractions of detail window, then rotation in degrees.",
+    "detail_ellipses": {
+      "KISS-ICP": [
+        0.51,
+        0.493,
+        0.477,
+        0.305,
+        11
+      ],
+      "KISS-Matcher": [
+        0.494,
+        0.584,
+        0.585,
+        0.475,
+        11
+      ]
+    }
+  }
+}

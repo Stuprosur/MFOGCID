@@ -1,0 +1,56 @@
+{
+  "optimizer": "PSO",
+  "populationSize": 100,
+  "updates": 60,
+  "switchGeneration": 30,
+  "C1": 1.49445,
+  "C2": 1.49445,
+  "maxW": 0.9,
+  "minW": 0.4,
+  "rmp": 0.3,
+  "elitesPerDonor": 2,
+  "completion": "GNC",
+  "gncFactor": 1.4,
+  "gncMaxIterations": 10,
+  "coarseThreshold": 0.1,
+  "fineExponent": 0.5,
+  "tauScale": 1,
+  "rifScale": 1,
+  "etaTauMultiplier": 50,
+  "sparseCount": 200,
+  "denseCount": 3000,
+  "matchCount": 500,
+  "timCount": 500,
+  "rifCount": 500,
+  "eulerXYZMaxAbsRad": [
+    3.141592653589793,
+    1.5707963267948966,
+    3.141592653589793
+  ],
+  "globalTranslationMaxAbs": 0.5,
+  "localTranslationMaxAbs": 0.5,
+  "preprocessSeed": 42,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "streamOffsets": {
+    "main": 0,
+    "rotation": 10000,
+    "translation": 20000,
+    "transfer": 100000
+  },
+  "evaluation": {
+    "feCap": 18000,
+    "rotationDeg": 5,
+    "translation": 0.025
+  }
+}

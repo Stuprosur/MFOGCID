@@ -1,0 +1,2 @@
+pair,pose_id,seed,tau,source_points,target_points,matches,inliers,inlier_pct,eligible_count,tim_count,rif_count,match_mismatches,tim_mismatches,rif_mismatches,status,matches_file,invariants_file
+Stanford/bunny,1,42,0.025851267604900773,3000,3000,500,78,15.6,25455,500,500,0,0,0,passed,../../input/Stanford/bunny/matches.csv,../../input/Stanford/bunny/invariant_indices.csv
